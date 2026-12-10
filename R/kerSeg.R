@@ -225,8 +225,8 @@ computeSTAT1 = function(n, K, r1, r2, n0=ceiling(0.05*n), n1=floor(0.95*n)) {
   scanZ$Z_D = ZD
 
   # test statistic Z_W
-  u.W = t*(t-1)*(n-t)/n
-  v.W = (n-t)*(n-t-1)*t/n
+  u.W = t/n
+  v.W = (n-t)/n
   mean.W = mu_Kx*u.W + mu_Ky*v.W
   var.W = var_Kx*u.W^2 + var_Ky*v.W^2 + 2*u.W*v.W*cov_Kx_Ky
   Z.W = (Kx*u.W + Ky*v.W - mean.W)/sqrt(var.W)
@@ -255,8 +255,8 @@ computeSTAT1 = function(n, K, r1, r2, n0=ceiling(0.05*n), n1=floor(0.95*n)) {
   scanZ$Z_W2 = ZW2
 
   # GKCP
-  u.W = t*(t-1)*(n-t)/n
-  v.W = (n-t)*(n-t-1)*t/n
+  u.W = t/n
+  v.W = (n-t)/n
   mean.W = mu_Kx*u.W + mu_Ky*v.W
   var.W = var_Kx*u.W^2 + var_Ky*v.W^2 + 2*u.W*v.W*cov_Kx_Ky
   Z.W = (Kx*u.W + Ky*v.W - mean.W)/sqrt(var.W)
@@ -338,8 +338,8 @@ computeSTAT2 = function(n, K, r1, r2, l0=ceiling(0.05*n), l1=floor(0.95*n)) {
   scanZ$Z_D = ZD
 
   # test statistic Z_W
-  u.W = t*(t-1)*(n-t)/n
-  v.W = (n-t)*(n-t-1)*t/n
+  u.W = t/n
+  v.W = (n-t)/n
   mean.W = mu_Kx*u.W + mu_Ky*v.W
   var.W = var_Kx*u.W^2 + var_Ky*v.W^2 + 2*u.W*v.W*cov_Kx_Ky
   W_v = as.vector(t(W))
@@ -389,8 +389,8 @@ computeSTAT2 = function(n, K, r1, r2, l0=ceiling(0.05*n), l1=floor(0.95*n)) {
   scanZ$Z_W2 = ZW2
 
   # GKCP
-  u.W = t*(t-1)*(n-t)/n
-  v.W = (n-t)*(n-t-1)*t/n
+  u.W = t/n
+  v.W = (n-t)/n
   mean.W = mu_Kx*u.W + mu_Ky*v.W
   var.W = var_Kx*u.W^2 + var_Ky*v.W^2 + 2*u.W*v.W*cov_Kx_Ky
   W_v = as.vector(t(W))

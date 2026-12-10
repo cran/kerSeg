@@ -18,6 +18,10 @@ kerseg1(n, K, r1=1.2, r2=0.8, n0=0.05*n, n1=0.95*n,
   \item{pval.perm}{If it is TRUE, the function outputs the p-value from doing B permutations, where B is another argument that you can specify. Doing permutation could be time consuming, so use this argument with caution as it may take a long time to finish the permutation.}
   \item{B}{This argument is useful only when pval.perm=TRUE. The default value for B is 100.}
 }
+\details{At each candidate cut, GPK is the permutation-covariance
+quadratic form of the two within-group off-diagonal kernel means.
+The ordinary W component weights each mean by its group's sample fraction;
+the two tilted fast-test components retain their separate definitions.}
 \value{
   Returns a list \code{stat} containing the each scan statistic, \code{tauhat} containing the estimated location of change-point, \code{appr} containing the approximated p-values of the fast tests when argument `pval.appr' is TRUE, and \code{perm} containing the permutation p-values of the fast tests and GKCP when argument `pval.perm' is TRUE. See below for more details.
   \item{seq}{A vector of each scan statistic (standardized counts).}

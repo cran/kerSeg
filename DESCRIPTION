@@ -1,20 +1,21 @@
 Package: kerSeg
 Type: Package
 Title: New Kernel-Based Change-Point Detection
-Version: 1.1
-Authors@R: c(person("Hoseung", "Song", role = c("aut", "cre"),
+Version: 1.1.1
+Authors@R: c(person("Hoseung", "Song", role = "aut",
                      email = "hosong@ucdavis.edu"),
-             person("Hao", "Chen", role = "aut"))
-Author: Hoseung Song [aut, cre],
-  Hao Chen [aut]
-Maintainer: Hoseung Song <hosong@ucdavis.edu>
+             person("Hao", "Chen", role = c("aut", "cre"),
+                    email = "hxchen@ucdavis.edu"))
+Author: Hoseung Song [aut],
+  Hao Chen [aut, cre]
+Maintainer: Hao Chen <hxchen@ucdavis.edu>
 Description: New kernel-based test and fast tests for detecting change-points or changed-intervals where the distributions abruptly change. They work well particularly for high-dimensional data.
     Song, H. and Chen, H. (2022)
-    <arXiv:2206.01853>.
+    <doi:10.48550/arXiv.2206.01853>.
 License: GPL (>= 2)
 Imports: Rcpp (>= 1.0.7)
 LinkingTo: Rcpp
 NeedsCompilation: yes
-Packaged: 2023-08-22 20:24:25 UTC; hsong3
+Packaged: 2026-12-09 23:42:38 UTC; hao
 Repository: CRAN
-Date/Publication: 2023-08-22 20:40:04 UTC
+Date/Publication: 2026-12-10 16:10:24 UTC

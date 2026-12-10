@@ -24,7 +24,8 @@ List statint(NumericMatrix K, NumericVector Rtemp, double R0, double r1, double 
             D(i,j) = Kx(i,j) - Ky(i,j);
             W1(i,j) = r1*(n-j+i)*Kx(i,j)/n + (j-i)*Ky(i,j)/n;
             W2(i,j) = r2*(n-j+i)*Kx(i,j)/n + (j-i)*Ky(i,j)/n;
-            W(i,j) = (n-j+i)*Kx(i,j)/n + (j-i)*Ky(i,j)/n;
+            const int m = j-i;
+            W(i,j) = (Kx(i,j)/(m-1) + Ky(i,j)/(n-m-1))/n;
         }
     }
     ret["Kx"] = Kx;

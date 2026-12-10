@@ -12,7 +12,7 @@
 \author{
 Hoseung Song and Hao Chen
 
-Maintainer: Hoseung Song (hosong@ucdavis.edu)
+Maintainer: Hao Chen (hxchen@ucdavis.edu)
 }
 \references{
   Song, H. and Chen, H. (2022). New kernel-based change-point detection. arXiv:2206.01853
